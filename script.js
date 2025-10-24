@@ -177,7 +177,7 @@ function showMainMessage(){
   const passInput = passwordPrompt.querySelector('#passInput');
   const passBtn = passwordPrompt.querySelector('#passBtn');
   const passMsg = passwordPrompt.querySelector('#passMsg');
-  const correctPass = "Juan te quiere mucho❤‍🔥";
+  const correctPass = "Juan te quiere mucho<3";
 
   passBtn.onclick = () => {
     if(passInput.value === correctPass){
@@ -253,4 +253,5 @@ if(musicBtn){
 
     document.body.appendChild(p);
   }
+
 })();
