@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para Ashley ✨</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Playfair+Display&family=Poppins:wght@300;400;600&family=Dancing+Script&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="main">
+    <h1><span class="star">💌</span> Para Ashley <span class="star">💌</span></h1>
+    <p class="lead">Un pequeño rincón hecho con calma. Presiona los botones para leer lo que guardo para ti.</p>
+
+    <div class="buttons">
+      <button class="btn" onclick="showMessage(1)">💬 Lo que pienso de ti</button>
+      <button class="btn" onclick="showMessage(2)">🌹 Lo que me haces sentir</button>
+      <button class="btn" onclick="showMessage(3)">✨ Una promesa</button>
+      <button class="btn music-btn" id="musicToggle">🎵 Reproducir música</button>
+    </div>
+
+    <div id="message" aria-live="polite"></div>
+
+    <div class="special">
+      <button class="special-btn" onclick="showMainMessage()">💖 Mi mensaje para ti</button>
+      <div id="mainMessage" class="main-message"></div>
+    </div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="audio/mimusica.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+
